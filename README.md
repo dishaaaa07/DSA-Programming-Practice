@@ -1,43 +1,42 @@
 # DSA Programming Practice
 
-This repository contains the Data Structures and Algorithms (DSA) problems I have been solving as part of my college learning and regular coding practice.
+A collection of Data Structures and Algorithms problems I'm solving as part of my learning journey, using **Java**.
 
-The main aim of keeping these solutions in one place is to track my progress, revise concepts, and get more comfortable with problem-solving using **Java**. The questions are taken from platforms like LeetCode, Codeforces, and GeeksforGeeks.
+This repository helps me practise problem-solving, strengthen my understanding of DSA concepts, and keep track of my progress. Problems are sourced from platforms such as LeetCode, GeeksforGeeks, and Codeforces.
 
-## What's inside?
+## Repository Structure
 
-The solutions are arranged into folders based on the topic, so they are easier to find and revise later.
+Solutions are organised by topic to make them easier to navigate and revisit.
 
-| Folder | What it covers |
-| --- | --- |
-| `Array` | Array operations, searching, duplicates, and common array problems |
-| `Basic Problem Solving` | Beginner-friendly logic, maths, and implementation problems |
-| `Hashmap` | Frequency counting and finding distinct elements |
-| `Stack` | Problems involving stack operations and string handling |
-| `String` | String comparison, character manipulation, and related problems |
+| Folder | Topics Covered |
+|---|---|
+| `Array` | Array operations, searching, duplicates, and traversal |
+| `Basic Problem Solving` | Logic, mathematics, and implementation |
+| `Hashmap` | Frequency counting and distinct elements |
+| `Stack` | Stack operations and related problems |
+| `String` | String comparison and character manipulation |
 
 ## Platforms
 
 - [LeetCode](https://leetcode.com/)
-- [Codeforces](https://codeforces.com/)
 - [GeeksforGeeks](https://www.geeksforgeeks.org/)
+- [Codeforces](https://codeforces.com/)
 
-Most solution files also include the problem name, platform, problem number, difficulty, and a link to the original question in the comments at the top.
+Each solution includes problem details, platform, difficulty, and the original problem link in the file comments wherever applicable.
 
 ## Language
 
-All solutions in this folder are written in **Java**.
+**Java**
 
-## How to use
+## Current Focus
 
-1. Open the folder for the topic you want to practise.
-2. Choose a `.java` file.
-3. Read the problem details and try to understand the approach.
-4. Run the code using a Java compiler or IDE.
-5. If needed, visit the problem link in the comments and try solving it again on the original platform.
+- Strengthening problem-solving fundamentals.
+- Practising arrays, strings, recursion, and other DSA topics.
+- Understanding approaches before attempting optimisation.
+- Writing solutions independently and improving them through practice.
 
-## A small note
+## About This Repository
 
-This is an ongoing collection, not a collection of perfect or final solutions. I will keep adding problems as I learn new concepts and practise more. Some solutions may be simple approaches written while learning, and I may improve them later.
+This is an ongoing learning repository, not a collection of final or perfect solutions. Some implementations may represent my initial approach to a problem and may be improved as my understanding develops.
 
-The goal is to stay consistent, understand the logic behind each problem, and gradually become better at DSA and coding.
+The goal is to build consistency, understand the logic behind each solution, and gradually become a stronger problem solver.
